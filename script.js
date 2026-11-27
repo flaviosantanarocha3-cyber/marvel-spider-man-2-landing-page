@@ -60,3 +60,22 @@ AOS.init({
     once: false,
     offset: 100
 });
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    const framesSpiderMan2 = [
+        'assets-spider-man-2/assets-spider-man-2/bg/01.png',
+        'assets-spider-man-2/assets-spider-man-2/bg/02.png',
+        'assets-spider-man-2/assets-spider-man-2/bg/03.png',
+        'assets-spider-man-2/assets-spider-man-2/bg/04.png',
+        'assets-spider-man-2/assets-spider-man-2/bg/05.png',
+        'assets-spider-man-2/assets-spider-man-2/bg/06.png',
+        'assets-spider-man-2/assets-spider-man-2/bg/07.png',
+        'assets-spider-man-2/assets-spider-man-2/bg/08.png',
+    ];
+
+    framesSpiderMan2.forEach((src) => {
+        const img = new Image();
+        img.src = src;
+    });
+});
